@@ -1,11 +1,15 @@
+let valor = Number(prompt("Digite o valor da compra:"));
 
-const numero = Number(prompt("Informe um número inteiro:"));
+if (valor >= 150) {
+    let desconto = valor * 0.02;
+    let total = valor - desconto;
 
-const resultado = numero % 2;
-
-if (resultado == 0) {
-    alert("esse numero é par");
+    alert("Desconto: " + desconto);
+    alert("Total: " + total);
 } else {
-    alert("esse numero é impar");
+    let cashback = valor * 0.02;
+
+    alert("Total: " + valor);
+    alert("Cashback: " + cashback);
 }
 
