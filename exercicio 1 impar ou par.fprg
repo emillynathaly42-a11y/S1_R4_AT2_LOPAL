@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="exercicio 1 impar ou par"/>
+        <attribute name="authors" value="I1HSA"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-13 10:01:49 "/>
+        <attribute name="created" value="STFIU0E7RUNGUDUxMk4xMjYyODUwOzIwMjYtMDQtMTM7IjA5OjI0OjU3ICI7MjQxOA=="/>
+        <attribute name="edited" value="STFIU0E7RUNGUDUxMk4xMjYyODUwOzIwMjYtMDQtMTM7IjEwOjAxOjQ5ICI7MTsyNTE0"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="par" type="Integer" array="False" size=""/>
+            <output expression="&quot;informe um numero intero&quot;" newline="True"/>
+            <input variable="par"/>
+            <if expression="par%2=0">
+                <then>
+                    <output expression="&quot;o seu numero &#233; par&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;o seu numero &#233; impar&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
